@@ -1,2 +1,2 @@
 # implemented features
-## FR-01: The system shall allow new users to register with name, email and password.
+## FR-02:The system shall send an email verification link upon registration.
